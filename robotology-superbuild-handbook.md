@@ -148,7 +148,7 @@ Following is a list a cases with relative recommended workflows
 
 ### Changing Configuration File
 
-> Bob is a new team member. He wants to get up to speed, poke around, and learn a bit about what is available before starting to develop. He has a blank-slate computer plus access to robots which are ready to go. He needs to pull a tagged demo named tag_a, run it, modify some configuration file parameters in the module_a module and install them to test the walk with the new parameters.
+> Bob is a new team member. He wants to get up to speed, poke around, and learn a bit about what is available before starting to develop. He has a blank-slate computer plus access to robots which are ready to go. He needs to pull a tagged demo named tag_a, run it, modify some configuration file parameters in the module_a module and install them to test its functionalities with the new parameters.
 
 ```bash
 git clone git@gitlab.icub.org:arocchi/robotology.git
