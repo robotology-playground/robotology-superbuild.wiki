@@ -7,7 +7,7 @@ The modules need ot be versioned using the GIT source revision tool. Repositorie
 Requirements
 ==========
 
-To simplify integration the software is developed and should be tested run on a single well-defined Linux distribution. At the moment this is Linux Ubuntu 13.04. This can change in the future when new releases are made available and contains important updates..
+To simplify integration the software is developed and should be tested run on a single well-defined Linux distribution. At the moment this is Linux Ubuntu 14.04. This can change in the future when new releases are made available and contains important updates..
 
 Installation
 ========
