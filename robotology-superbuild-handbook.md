@@ -2,7 +2,7 @@ This handbook contains a guide for installing the robotology build system.
 
 The single ''super'' build (the robotology build) pulls code from all the repositories and compiles everything. This mechanisms work similar to a binary distribution, but it provides access to the source code and ''forces'' everybody to get used to the toolchain. Contributions are favored by the fact that everybody has access to the sources and can compile all the modules.
 
-The modules need ot be versioned using the GIT source revision tool. Repositories can be hosted on different servers depending on the choice of the group that maintains it. For example open source code can be hosted on [Github](https://github.com]. 
+The modules need ot be versioned using the GIT source revision tool. Repositories can be hosted on different servers depending on the choice of the group that maintains it. For example open source code can be hosted on [Github](https://github.com). 
 
 Requirements
 ==========
