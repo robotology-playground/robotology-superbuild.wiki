@@ -62,10 +62,10 @@ choosing to install the superbuild with the default installation.
 Super Build Workflow
 ================
 
-Once you perform a 
+After the first installation you need to refreshing your terminal sourcing your .bashrc 
 
 ```bash
-source robotology-setup.bash
+source ~/.bashrc
 ```
 
 it is possible to develop your own modules by having them link against the super build-installed libraries.
