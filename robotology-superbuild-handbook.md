@@ -54,8 +54,10 @@ git clone git@github.com:robotology-playground/robotology-superbuild.git
 and proceed with the setup, from inside the robotology-superbuild folder
 
 ```bash
-sudo setup.sh
+./setup.sh
 ```
+
+choosing to install the superbuild with the default installation.
 
 Super Build Workflow
 ================
