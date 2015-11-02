@@ -45,7 +45,7 @@ cat ~/.ssh/id_rsa.pub
 and add it to your [Github ssh keys](https://github.com/settings/ssh)
 If you wish  you can add color in git, and notification of the current branch while navigating folders. See the Additional Steps section for more info.
 
-After configuring git you can proceed to download the robotology build system
+After configuring git you can download the robotology build system
 
 ```bash
 git clone git@github.com:robotology-playground/robotology-superbuild.git
