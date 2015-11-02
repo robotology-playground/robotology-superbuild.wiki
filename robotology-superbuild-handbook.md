@@ -57,7 +57,8 @@ and proceed with the setup, from inside the robotology-superbuild folder
 ./setup.sh
 ```
 
-choosing to install the superbuild with the default installation.
+choosing to install the superbuild with the simulation or robot installation.
+If you are not on the robot embedded pc (e.g. PC 104 or COM Express) you should choose the simulation installation.
 
 Super Build Workflow
 ================
