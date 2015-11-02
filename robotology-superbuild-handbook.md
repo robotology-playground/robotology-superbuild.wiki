@@ -7,7 +7,7 @@ The modules need ot be versioned using the GIT source revision tool. Repositorie
 Requirements
 ==========
 
-To simplify integration the software is developed and should be tested run on a single well-defined Linux distribution. At the moment this is Linux Ubuntu 14.04. This can change in the future when new releases are made available and contains important updates..
+To simplify integration the software is developed and should be tested run on a single well-defined Linux distribution. At the moment this is Linux Ubuntu 14.04. This can change in the future when new releases are made available and contains important updates.
 
 Installation
 ========
@@ -51,17 +51,10 @@ After configuring git you can proceed to download the robotology build system
 git clone git@github.com:robotology-playground/robotology-superbuild.git
 ```
 
-and switch to the desired tag (see the Use cases section).
-and to install your dependencies by running, from inside the robotology-superbuild folder
+and proceed with the setup, from inside the robotology-superbuild folder
 
 ```bash
-sudo scripts/get_dependencies.sh
-```
-
-lastly, you can begin the build process by running
-
-```bash
-scripts/bootstrap.sh
+sudo setup.sh
 ```
 
 Super Build Workflow
