@@ -74,7 +74,7 @@ To begin with the easiest, after building the superbuild, you will have in the b
 
 To build and install it you can proceed in two ways:
 
-1) Run
+* Run:
 
 ```bash
 cd $ROBOTOLOGY_ROOT/build/modules/module_a
@@ -83,7 +83,7 @@ make install
 ```
 which has the advantage of being easily integrated inside the qtcreator/kdevelop workflow, by selecting the right build folder when opening $ROBOTOLOGY_ROOT/modules/module_a/CMakeLists.txt and [adding a build step for installation to the project](http://www.vladislavonline.com/wp-content/uploads/2011/07/QTCreator.png) 
 
-2) Run
+* Run:
 
 ```bash
 cd $ROBOTOLOGY_ROOT/build/
