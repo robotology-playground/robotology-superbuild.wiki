@@ -72,9 +72,9 @@ source ~/.bashrc
 Multiple robotology development workflows are possible. 
 To begin with the easiest, after building the superbuild, you will have in the build folder a set of out-of-source build folders for your modules. For example, for module_a, you will have a folder $ROBOTOLOGY_ROOT/build/modules/module_a
 
-To build it you can proceed in two ways:
+To build and install it you can proceed in two ways:
 
-1) run
+1) Run
 
 ```bash
 cd $ROBOTOLOGY_ROOT/build/modules/module_a
@@ -83,7 +83,8 @@ make install
 ```
 which has the advantage of being easily integrated inside the qtcreator/kdevelop workflow, by selecting the right build folder when opening $ROBOTOLOGY_ROOT/modules/module_a/CMakeLists.txt and [adding a build step for installation to the project](http://www.vladislavonline.com/wp-content/uploads/2011/07/QTCreator.png) 
 
-2) run
+2) Run
+
 ```bash
 cd $ROBOTOLOGY_ROOT/build/
 make module_a
