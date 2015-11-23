@@ -69,73 +69,29 @@ After the first installation you need to refreshing your terminal sourcing your 
 source ~/.bashrc
 ```
 
-it is possible to develop your own modules by having them link against the super build-installed libraries.
-While an easy workflow would be to work in the source folders downloaded by the superbuild, there is currently a bug that can cause loss of non-pushed modifications to a source folder in the case when the corresponding build folder for a module is deleted.
-For this reason, when working on a certain, module, let's call it module_a, it is advised to run the following steps.
-
-```bash
-cp -R robotology/modules/module_a my_worskspace/
-cd my_workspace/module_a
-mkdir build
-cd build
-cmake .. -DCMAKE_INSTALL_PREFIX=$ROBOTOLOGY_ROOT/build/install
-make
-make install
-```
-
-where the `my_workspace` folder is your preferred folder for developing, and might be a catkin workspace if you are developing a catkin module. Notice how the make install step is needed if you are developing a shared library, while it is not needed if you are working on an executable only project, in which case of course you must remember run the executable locally to test it (e.g. `./module_a` runs the local version, `module_a` looks for the installed version)
-You can do the same with a file browser and QtCreator, by copying your module folder in your preferred location, opening the CMakeLists.txt file with QtCreator from the shell, e.g.
-
-```bash
-qtcreator my_workspace/module_a &
-```
-
-and then, on the CMake build menu, set as arguments 
-```
--DCMAKE_INSTALL_PREFIX=$ROBOTOLOGY_ROOT/build/install
-```
-
-then, in the projects section, you can add a make install build step.
- ![custom build step instructions](http://www.vladislavonline.com/wp-content/uploads/2011/07/QTCreator.png "Adding a custom install build step on qtcreator")
-
-
-Alternative Workflows
--------------------------------
-
-Other robotology development workflows are possible. 
+Multiple robotology development workflows are possible. 
 To begin with the easiest, after building the superbuild, you will have in the build folder a set of out-of-source build folders for your modules. For example, for module_a, you will have a folder $ROBOTOLOGY_ROOT/build/modules/module_a
 
-To build it you can proceed to run
+To build it you can proceed in two ways:
+
+1) run
 
 ```bash
 cd $ROBOTOLOGY_ROOT/build/modules/module_a
 make
 make install
 ```
+which has the advantage of being easily integrated inside the qtcreator/kdevelop workflow, by selecting the right build folder when opening $ROBOTOLOGY_ROOT/modules/module_a/CMakeLists.txt and [adding a build step for installation to the project](http://www.vladislavonline.com/wp-content/uploads/2011/07/QTCreator.png) 
 
-which has the advantage of being easily integrated inside the qtcreator workflow, by selecting the right build folder when opening $ROBOTOLOGY_ROOT/modules/module_a/CMakeLists.txt and [adding a build step for installation to the project](http://www.vladislavonline.com/wp-content/uploads/2011/07/QTCreator.png) 
+2) run
+```bash
+cd $ROBOTOLOGY_ROOT/build/
+make module_a
+```
 
 ### A note of advice
 
-***warning*** at the time of writing, running ```make module_a``` from the main build folder (e.g. $ROBOTOLOGY_ROOT/build) is dangerous as it might reset your src folder (e.g. $ROBOTOLOGY_ROOT/modules/module_a) to the version on the repository, discarding your changes. If you want to be sure you will never run that command in the wrong moment, you should run
-
-```bash
-cd $ROBOTOLOGY_ROOT/build
-rm Makefile
-cd $ROBOTOLOGY_ROOT
-rm CMakeLists.txt
-```
-
-when you will need to update the superbuild, you can always clone it from scratch or run
-
-```bash
-cd $ROBOTOLOGY_ROOT
-git checkout CMakeLists.txt
-cd $ROBOTOLOGY_ROOT/build
-cmake ..
-```
-
-to restore the deleted files.
+***warning*** running ```make module_a``` from the main build folder (e.g. $ROBOTOLOGY_ROOT/build) build first all the dependency of module_a and it might reset your "custom" CMake variables related to module_a.
 
 Use Cases
 ========
