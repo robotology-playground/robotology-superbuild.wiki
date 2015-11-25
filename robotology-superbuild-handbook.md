@@ -256,19 +256,17 @@ Creating a new Project in Github and adding it to the superbuild
 
 From the [new repository](https://github.com/new) page, you need to create a new repository for your module. Once you have the new project, let's call it project_x, you need to create a new file inside the robotology/cmake folder named Buildproject_x.cmake
 You can take any other file in the same folder as example.
-Once you add the Buildproject_x.cmake file, you need to modify che main CMakeLists.txt file in the superbuild folder by adding the line
+Once you add the Buildproject_x.cmake file, you need to modify che main CMakeLists.txt file in the superbuild folder by adding the line:
 
 ```
-find_or_build_package(project_x)
+# Compile project_x
+set(SUPERBUILD_project_x ON CACHE BOOL "Flag to compile project_x")
+IF(SUPERBUILD_project_x)
+        find_or_build_package(project_x)
+ENDIF(SUPERBUILD_project_x)
 ```
 
-Since the robotology build does not provide at the moment a build_package macro, and until it does, in case your module exports libraries and includes used by other modules, it is advised to add to the CMakeLists.txt file also the command
-
-```
-set(USE_SYSTEM_PROJECT_X OFF CACHE BOOL "Initial cache")
-```
-
-Then you can add the modifications to robotology and push them
+Then you can add the modifications to robotology and push them:
 
 ```bash
 git add cmake/Buildproject_x.cmake
@@ -280,9 +278,7 @@ git push origin master
 Freezing dependencies and modules versions
 ------------------------------------------------------------------
 
-By writing the correct hashtag for dependency or modules in the ```cmake/ProjectsTags.cmake``` file it is possible to use a specific set of tags/branches for a build.
-
-In the branch ```DRC_third_sprint_week``` of the robotology folder, you can take a look at a working example for the ProjectsTags.cmake file
+By writing the correct hashtag for dependency or modules in the ```cmake/ProjectsTags.cmake``` file it is possible to use a specific set of tags for a build.
 
 
 Simulation, Robot, Default profiles
@@ -309,7 +305,7 @@ Also remember that in qtcreator hovering the mouse over the filename in the top 
 Additional Steps
 ============
 
-You can increase your productivity in using git by following the steps below
+You can increase your productivity in using git by following the steps below:
 
 Some Color
 -----------------
