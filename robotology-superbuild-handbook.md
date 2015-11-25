@@ -333,7 +333,7 @@ fi
 Dependencies List
 =================
 
-If you don't have root access on your machine you will not be able to download the robotology-superbuild dependencies using our scripts; nevertheless here you can find the complete list of the dependencies for Ubuntu 14.04:
+If you don't have root access on your machine you will not be able to download the robotology-superbuild dependencies using our scripts; nevertheless here you can find the complete list of the dependencies (for all the repos in the robotology superbuild) for Ubuntu 14.04:
 
 * build-essential 
 * cmake 
@@ -369,6 +369,7 @@ If you don't have root access on your machine you will not be able to download t
 * ros-indigo-stereo-image-proc 
 * ros-indigo-image-transport* 
 * ros-indigo-rviz-imu-plugin 
+* libpcl*
 * python3-sip-dev 
 * python-numpy 
 * python-scipy 
@@ -392,3 +393,7 @@ If you don't have root access on your machine you will not be able to download t
 * python3-nose 
 * python3-pip 
 * python3-vcstool
+* python-pip
+* gazebo5
+* libgazebo5-dev
+* libopencv2.4 (check $ROBOTOLOGY_ROOT/scripts/admin/get_libopencv_nonfree.sh)
