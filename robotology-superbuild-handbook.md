@@ -63,7 +63,7 @@ If you are not on the robot embedded pc (e.g. PC 104 or COM Express) you should 
 Super Build Workflow
 ================
 
-After the first installation you need to refreshing your terminal sourcing your .bashrc 
+After the first installation you need to refresh your terminal by sourcing your .bashrc:
 
 ```bash
 source ~/.bashrc
@@ -92,7 +92,7 @@ make module_a
 
 ### A note of advice
 
-***warning*** running ```make module_a``` from the main build folder (e.g. $ROBOTOLOGY_ROOT/build) build first all the dependency of module_a and it might reset your "custom" CMake variables related to module_a.
+***warning*** running ```make module_a``` from the main build folder (e.g. $ROBOTOLOGY_ROOT/build) first builds all the dependencies of module_a, and it might reset your "custom" CMake variables related to module_a.
 
 Use Cases
 ========
