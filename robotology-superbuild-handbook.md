@@ -55,6 +55,7 @@ and start the building process, selecting the repos that you want to download on
 
 ```bash
 mkdir -p build
+cd build
 ccmake ..
 ```
 Here is the view that you should see:
@@ -69,7 +70,7 @@ Simply put ON the projects you need (e.g. I am working on WALKMAN robot, so I wi
 
 Do the same for the sub-projects that will appear after configuring again (type 'c' and you will see the available repositories in the projects we put ON).
 
-After choosing the projects, type 'c', again 'c' and then 'g' (generate step).
+After choosing the projects, type 'c', wait for the configuration, again 'c', wait for the configuration and then 'g' (generate step).
 
 The superbuild is now configured, before starting using it we need to source the robotology-setup.bash in our .bashrc, in order to update the ENV variables according to the superbuild. 
 
