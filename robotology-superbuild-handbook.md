@@ -42,7 +42,7 @@ cat ~/.ssh/id_rsa.pub
 # ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC6eNtGpNGwstc....
 ```
 
-and add it to your host ssh key panel, for example [Github ssh keys](https://github.com/settings/ssh)
+and add it to your host ssh key panels, for example [Github ssh keys](https://github.com/settings/ssh)
 If you wish  you can add color in git, and notification of the current branch while navigating folders. See the Additional Steps section for more info.
 
 After configuring git you can download the robotology build system
@@ -50,7 +50,12 @@ After configuring git you can download the robotology build system
 ```bash
 git clone git@github.com:robotology-playground/robotology-superbuild.git
 ```
+downloading the basic dependencies for ADVR-core
 
+```bash
+cd robotology-superbuild
+./scripts/basic_setup.sh
+```
 and start the building process, selecting the repos that you want to download on your superbuild:
 
 ```bash
