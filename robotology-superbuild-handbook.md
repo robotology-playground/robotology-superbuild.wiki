@@ -77,7 +77,15 @@ Do the same for the sub-projects that will appear after configuring again (type 
 
 After choosing the projects, type 'c', wait for the configuration, again 'c', wait for the configuration and then 'g' (generate step).
 
-The superbuild is now configured, before starting using it we need to source the robotology-setup.bash in our .bashrc, in order to update the ENV variables according to the superbuild. 
+The superbuild is now configured, enjoy it!
+
+
+
+
+Super Build Workflow
+================
+
+Before starting using the superbuild we need to source the robotology-setup.bash in our .bashrc, in order to update the ENV variables according to the superbuild. 
 
 Just add this line on you .bashrc
 
@@ -85,13 +93,6 @@ Just add this line on you .bashrc
 . /PATH/TO/robotology-setup.bash
 # e.g. . /home/lucamuratore/robotology-superbuild/robotology-setup.bash
 ```
-
-
-
-
-
-Super Build Workflow
-================
 
 After the first installation you need to refresh your terminal by sourcing your .bashrc:
 
